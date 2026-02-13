@@ -2,23 +2,36 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
+  background: #efe9e1;
+  color: #57473a;
 }
 
 .navbar {
   display: flex;
   gap: 20px;
   padding: 20px;
-  background-color: #222;
+  background: #57473a;
+  box-shadow: 0 4px 8px rgba(87, 71, 58, 0.2);
 }
 
 .navbar a {
-  color: white;
+  color: #efe9e1;
   text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #57473a;
+  background: #efe9e1;
+  padding: 5px;
+  border-radius: 5px;
 }
 
 .navbar a.active {
   font-weight: bold;
-  color: yellow;
+  color: #efe9e1;
+  text-shadow: 0 0 5px #efe9e1;
 }
 
 .container {
@@ -31,10 +44,11 @@ body {
 }
 
 .card {
-  border: 1px solid #ddd;
+  border: 1px solid #57473a;
   padding: 15px;
   width: 150px;
   text-align: center;
+  background: #efe9e1;
 }
 
 .card img {
@@ -45,15 +59,30 @@ button {
   margin: 5px;
   padding: 5px 10px;
   cursor: pointer;
+  background: #57473a;
+  color: #efe9e1;
+  border: none;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #efe9e1;
+  color: #57473a;
+  border: 1px solid #57473a;
 }
 
 .cart-item {
-  border: 1px solid #ccc;
+  border: 1px solid #57473a;
   padding: 15px;
   margin-bottom: 10px;
+  background: #efe9e1;
+  color: #57473a;
+  border-radius: 5px;
 }
 
 .empty {
   padding: 40px;
   text-align: center;
+  color: #57473a;
 }

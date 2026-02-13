@@ -1,0 +1,2937 @@
+Jan, 2023
+
+Version Control System
+
+Study Session
+
+Google Developers Students Clubs
+Addis Ababa Science and Technology University
+
+● What is VCS
+
+Outline
+
+- What is HTML
+- HTML elements and tags
+
+● Git / GitHub
+- What is semantic HTML
+- Common semantic HTML tags
+
+What is VCS?
+
+Introduction to Version Control Systems
+
+Version Control System
+Version control, also known as source control, is the
+practice of tracking and managing changes to
+software code. Version control systems are software
+tools that help software teams manage changes to
+source code over time. As development
+environments have accelerated, version control
+systems help software teams work faster and
+smarter.
+Read More About VCS
+
+Beneﬁts of using VCS
+-
+
+A complete long-term change history of every ﬁle. This means every change
+made by many individuals over the years. Changes include the creation and
+deletion of ﬁles as well as edits to their contents.
+
+-
+
+Branching and merging. Having team members work concurrently is a
+no-brainer, but even individuals working on their own can beneﬁt from the
+ability to work on independent streams of changes.
+
+-
+
+Traceability. Being able to trace each change made to the software and being
+able to annotate each change with a message describing the purpose and
+intent of the change can help not only with root cause analysis and other
+forensics.
+
+● GitHub
+
+Popular Version
+Control Systems
+
+● GitLab
+● Bitbucket
+● Azure Devops Server
+● Mercurial
+… and many more
+
+Git / GitHub
+Introduction to using Git and GitHub
+
+Git / GitHub
+Git is a version control system that manages
+and keeps track of your code.
+GitHub is a hosting service for Git
+repositories that lets you share and manage
+your code ﬁles on the internet
+By far, the most widely used modern version
+control system in the world today is Git.
+Git is a mature, actively maintained open
+source project
+
+Git
+Install git and create a GitHub account
+The first two things you'll want to do are install git and
+create a free GitHub account.
+
+After installing follow this tutorials to start using git.
+
+-
+
+Git for beginners
+Getting a repository
+
+The End
+Google Developers Students Clubs
+Addis Ababa Science and Technology University
+
+Introduction
+to React
+GDG AASTU 2025
+
+Table of Contents
+
+1
+
+What is React & why we use it?
+
+2
+
+JSX, Components, Virtual DOM
+
+3
+
+Benefits of React
+
+4
+
+Installing Node.js, npm, VS Code
+
+5
+
+Tools: create-react-app
+
+6
+
+Task 1
+
+Introduction to React
+
+3
+
+What is React?
+Definition: A JavaScript library for
+building user interfaces (UI).
+Origin: Created by Facebook (Meta)
+and maintained by a large community.
+Focus: It focuses specifically on the
+"View" layer (what the user sees).
+Philosophy: "Learn Once, Write
+Anywhere" (Web, Mobile with React
+Native).
+
+Introduction to React
+
+4
+
+Core Concept 1 - JSX
+JSX = JavaScript XML.
+It's a syntax extension that lets us write HTML-like code inside your JavaScript.
+Example:
+const element = <h1>Hello, world!</h1>;
+Why? It keeps logic (JS) and presentation (HTML) together in the component. Which
+makes the code more readable and easier to write.
+
+Introduction to React
+
+5
+
+Key Rules of JSX:
+-
+
+Return a single parent element: Use a <div> or a special empty tag <> </> (called a
+Fragment).
+Close all tags: <img />, <br /> must be self-closing.
+Use className instead of class: class is a reserved word in JavaScript.
+
+<div className="header">My Header</div>
+-
+
+You can embed JavaScript expressions inside JSX using curly braces { }:
+
+const name = "Jane";
+const greeting = <h1>Welcome, {name}!</h1>;
+// Renders: <h1>Welcome, Jane!</h1>
+
+Introduction to React
+
+Core Concept 2 - Components
+The Building Blocks: React splits the UI into independent, reusable pieces called
+Components.
+Thinking in React:
+A Button is a component.
+A Navbar is a component.
+The whole Page is a component that holds other components.
+Benefit: Modularity and Reusability. If a button breaks, you fix the Button component, and
+it updates everywhere.
+
+6
+
+Introduction to React
+
+Components - Example
+// This is a functional component
+function WelcomeButton() {
+return <button>Click Me!</button>;
+}
+// You can then use it like an HTML tag
+function App() {
+return (
+<div>
+<h1>My App</h1>
+<WelcomeButton /> {/* Custom component! */}
+</div>
+);
+}
+
+7
+
+Introduction to React
+
+Core Concept 3 - Virtual DOM
+DOM (Document Object Model): The browser's structure of the webpage. Updating the
+real DOM is slow.
+The Virtual DOM: A lightweight copy of the real DOM kept in memory.
+How it works:
+React updates the Virtual DOM first (which is instant).
+It compares the Virtual DOM to the Real DOM ("Diffing").
+It only updates the specific parts that changed on the Real screen.
+Benefit: We donʼt need to update the whole DOM and refresh the whole page.
+
+8
+
+Introduction to React
+
+Why React?
+-
+
+Speed & Performance: Thanks to the Virtual DOM, apps feel fast and responsive.
+
+-
+
+Modularity & Reusability: Components make your codebase organized and
+scalable. Large teams can work on different components without conflict.
+
+-
+
+Dynamic UIs: It's exceptionally good at handling data that changes over time (e.g.,
+social media feeds, live scores, dashboards).
+
+-
+
+Great Developer Experience: Strong community, excellent tools (like React
+DevTools), and a rich ecosystem of libraries.
+
+-
+
+One-Way Data Flow: Data flows down from parent to child, making app logic
+predictable.
+
+9
+
+Introduction to React
+
+10
+
+The Setup (Prerequisites)
+To run React, we need three tools:
+-
+
+Node.js: A runtime environment to run
+JavaScript outside the browser.
+npm (Node Package Manager): Included with
+Node. Itʼs like an "App Store" for code libraries.
+VS Code: The code editor.
+Git: for version control.
+
+Introduction to React
+
+11
+
+Tools: create-react-app and vite
+create-react-app
+
+Vite - Faster, lighter, more flexible
+
+Official tool from React team
+
+Blazing fast cold start and hot reload
+
+Zero configuration needed
+
+More configurable from the beginning
+
+Perfect for learning
+
+Smaller bundle size
+
+Includes testing, build tools, and dev server
+
+Better for production apps
+
+npx create-react-app my-app
+
+npm create vite@latest my-app -- --template react
+
+cd my-app
+
+cd my-app
+
+npm start
+
+npm run dev
+
+Introduction to React
+
+12
+
+Task 1:
+Create homepage showing: “Welcome to
+My To-Do App” using JSX.
+
+Introduction to React
+
+13
+
+Task Solution
+1.
+
+Creating the App
+
+Open a folder you want to place the project in
+Right click and open in terminal
+Run the command:
+
+npx create-react-app my-todo-app
+
+Open the folder in Vs Code:
+
+cd my-todo-app
+code .
+
+Introduction to React
+
+14
+
+Project Structure & Running
+2. Project details
+node_modules: Where all the dependencies live (don't touch this!).
+public: Static assets (images, index.html).
+src: This is where we work.
+●
+●
+
+App.js: The main component.
+index.js: The entry point.
+
+To Start the App: Open the terminal in VS Code (Ctrl + ~) and run:
+npm start
+
+Introduction to React
+
+To-do App
+
+15
+
+import './App.css';
+
+function App() {
+
+Open src/App.js.
+
+return (
+
+Delete everything inside the return ( ... )
+statement (keep the outer div).
+
+<div className="App">
+<header className="App-header">
+
+Add your own JSX.
+
+<h1>Welcome to My To-Do App</h1>
+
+Save and look at the browser.
+
+<p>Created with React</p>
+</header>
+</div>
+);
+}
+
+export default App;
+
+Introduction to React
+
+16
+
+Setting Up Git
+git config --global user.name "Your GitHub Username"
+
+1.
+
+Configure your Git client
+
+git config --global user.email "your_email@example.com"
+
+(done only once)
+git init
+
+2.
+3.
+
+git add .
+
+Create a Repository on GitHub
+Start local Repository
+
+git commit -m "Initial commit"
+
+4.
+
+Link Local To remote
+
+5.
+
+Push your local commits to the remote
+repository
+
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+git push -u origin main
+
+Introduction to React
+
+17
+
+Home Work:
+Task: Start Your "Dream Project"
+Goal: Create the "Landing Page" for a project you want to build during
+this course.
+Instructions:
+1. Brainstorm: Think of a website idea that excites you.
+Examples: A personal portfolio, a fansite for a band, a coffee shop
+menu, or a startup idea.
+2. Edit `App.js`: Clear out the default React code inside the `return()`.
+3. Write JSX: Create a simple homepage using mainly text elements
+(`<h1>`, `<h2>`, `<p>`, `<ul>`).
+Constraint: No complex logic yet, just the "View."
+
+Introduction to React
+
+18
+
+Home Work …
+-
+
+Upload your work to github through git.
+
+-
+
+Update your status on the google sheet, Here
+
+Introduction to React
+
+19
+
+Recap
+●
+●
+●
+
+React is a library for building
+dynamic UIs
+JSX lets us write HTML inside
+JavaScript
+Components = reusable UI
+blocks
+
+●
+●
+●
+●
+
+Virtual DOM makes React fast
+Installed Node.js, npm, VS Code
+Learned to create a project
+using create-react-app
+Completed Task 1: your first
+React page
+
+Introduction to React
+
+Questions?
+
+20
+
+Questions?
+
+Introduction to React
+
+Next Lesson
+
+21
+
+Next Lesson
+Create Functional Components
+Passing Props
+
+map() and filter() in react.js
+
+map() in React.js
+
+🤔 what it does? 🤔
+
+map() is used in React to loop through an array and return JSX.
+
+Why we use it in React
+To display lists (products, users, posts…)
+To dynamically create components from data
+
+Important point
+Always add a key prop when rendering lists
+
+Why ?
+
+React uses the key to identify each item in a list so it knows:
+which item changed
+which item was removed
+which item was added
+
+Without a key, React gets confused when updating the UI.
+With a key, React updates only the changed items , faster & correct.
+
+filter() in React.js
+
+🤔 what it does? 🤔
+
+filter() is used to select only the items that match a condition.
+
+Why we use it in React
+To show only specific items (e.g., only expensive products)
+To implement search or filtering features
+
+what about searching?
+
+⚠️ Common Mistakes to Avoid
+❌ 1. Forgetting parentheses
+❌ 2. Using index as key unnecessarily
+
+Only use index when the list never changes.
+
+⭐ Final Summary
+map() → transforms data → returns JSX → used to render lists
+filter() → selects data → used for search and filtering
+Common pattern: array.filter().map()
+Must include key when rendering lists
+
+THANK YOU
+
+REACT INSTALLATION
+& GIT SETUP
+
+REVISION ON REACT FORM LAST WEEK’S
+SESSION
+Created by Facebook (Meta)
+Component-based architecture
+Virtual DOM for efficient updates
+Used for single-page applications
+Large ecosystem & community
+
+Tools to Install to use for this session :
+Node.js & npm (JavaScript runtime)
+Create React App (starter kit)
+Git (version control)
+GitHub account (cloud hosting)
+
+STEPS TO USE REACT
+Step 1 - Install Node.js
+Download from nodejs.org
+Choose LTS version (Recommended)
+Run installer with default settings.
+Includes npm automatically .
+Verify Installation:
+to verify installation write the following code on the terminal (“node --version ”).
+you will get the version of the node you installed like this (“# v18.x.x or higher”)
+
+TWO WAYS TO INSTALL REACT
+
+CREATE REACT APP (CRA)
+
+Official React team's tool
+Traditional, battle-tested
+More configuration included
+Larger initial bundle size
+
+VITE + REACT
+
+Modern build tool
+Faster development server
+Smaller bundle size
+More manual configuration
+
+Step 2 - Install React set up (Method is Recommended)
+Method One : using Create React App (CRA)
+Installation Command : (“npx create-react-app my-app”)
+What gets installed React set up, Webpack, development server, Build scripts.
+Run the commands :
+cd my-app
+npm install
+Project structure :
+my-app/
+node_modules/
+public/
+src/
+App.js
+App.css
+index.js
+package.json
+README.md
+
+├──
+├──
+├──
+│ ├──
+│ ├──
+│ └──
+├──
+└──
+
+Step 2 - Install React set up
+Method Two : Vite + React
+Installation Command : (“npm create vite@latest my-app -- --template react”)
+Run the commands :
+cd my-app
+npm install
+npm run dev
+What happens Ultra-fast server starts , Opens http://localhost:5177 (default)
+Project Structure
+my-app/
+node_modules/
+src/
+App.jsx
+main.jsx
+App.css
+index.html
+package.json
+vite.config.js
+
+├──
+├──
+│ ├──
+│ ├──
+│ └──
+├──
+├──
+└──
+
+REVISION ON GIT
+Git: Version Control System
+Tracks changes in your code
+Enables efficient collaboration
+Maintains history of work
+Easy to revert changes
+
+Why Use Git?
+Version Control
+
+✓
+✓ Collaboration
+✓ Branching & Merging
+✓ Distributed System
+✓ Tracking Changes
+✓ Undoing Mistakes
+✓ Industry Standard
+
+INSTALLING GIT
+Windows:
+1.Download from git-scm.com
+2.Run installer (default options)
+3.Git Bash included
+
+macOS:
+Run the one of following commands
+on bash
+xcode-select --install
+or
+brew install git
+
+verify :
+Run the command
+git --version
+
+Linux (Ubuntu/Debian):
+Run the following commands on bash
+sudo apt update
+sudo apt install git
+
+FIRST TIME SETTING UP GIT
+RUN THE FOLLOWING COMMADS ON BASH
+
+ESSENTIAL GIT COMMANDS
+
+BRANCHING & REMOTE OPERATIONS
+
+COMPLETE REACT + GIT WORKFLOW
+
+STATE MANAGEMENT
+A state is a piece of data inside a React component that is expected
+to change and causes the component to re-render when it does. A
+variable inside a react component that acts as state is called state
+variable.
+
+Local variables wouldn’t cause
+the component to re-render,
+nor would the component be
+aware of any changes to the
+variable during a re-render. So
+thats why we need state
+variables.
+
+useState
+useState is a special type of function ( also known as a hook ) that react provides to let us
+declare state variables.
+
+In action
+Lets use useState and rewrite
+our counter component.
+
+In
+action
+Lets use useState and
+rewrite our counter
+component.
+
+Class Work
+
+Create a counter application.
+Requirements:
+1 .Use useState to manage the counter
+2. include buttons for increment, decrement and reset.
+
+Bonus : Disable the decreement button if the count is 0
+
+Homework
+1
+
+Your task is to create a mini calculator that performs addition, subtraction,
+multiplication, and division. Try to give it a beautiful UI.
+
+2
+
+Push the code to github
+
+3
+
+Add to the attendance sheet
+
+Thank you!
+
+EXPLORING REACT'S CAPABILITIES
+
+Understanding
+useEffect in
+React
+
+1. What is useEffect?
+useEffect is a hook in React that lets functional components perform side effects. Side effect is basically
+anything your component does that affects something outside the normal process of rendering UI, or that
+depends on something outside your component.
+1.1) Pure Rendering vs Side Effects
+Pure rendering means:
+You get some props and state → return JSX (the UI)
+No external changes happen
+Same inputs always give same output
+Example of pure rendering:
+
+Fig 1
+
+If name is "Alice", it always returns <h1>Hello, Alice!</h1>
+No side effect: it doesn’t fetch data, doesn’t modify local storage, does
+not respond to events.
+
+Side effects are things that:
+1. Interact with the outside world
+2. Don’t just calculate JSX
+Examples:
+Fetching API data → modifies component state asynchronously
+Timers → setTimeout, setInterval
+Event listeners → window.addEventListener("resize", ...)
+Local storage → saving or reading data
+Manual DOM updates → e.g., focus an input
+These are "side effects" because they are side operations outside React’s pure rendering.
+
+1.2) Why do We need to separate sideEffects with pure
+Rendering
+React separates rendering from side effects to keep UI updates predictable, consistent, and efficient.
+1. Rendering is pure
+Given the same props and state, React should always produce the same UI.
+Nothing else should change in the world — just the virtual DOM.
+This makes React fast, because it can re-render freely without worrying about unexpected
+consequences.
+2. Side effects are impure
+They interact with the outside world: API, timers, DOM, local storage.
+If React allowed side effects inside render, every re-render could trigger them → chaos: repeated
+fetches, duplicated event listeners, performance problems.
+
+Fig 2) Fetching Data without using UseEffect
+
+For the previous Example The Fetch runs every time it renders, so in order to
+fetch based on some conditions we need to use useEffect
+
+2. Syntax of useEffect
+
+Explanation:
+First argument (callback) → the function to run (side effect).
+Optional return function → cleanup function, runs before the effect is removed or component unmounts.
+Second argument (dependencies) → an array of values that control when the effect runs.
+
+Scenario
+
+Dependency Array
+
+Behavior
+
+Run once on mount
+
+[]
+
+Effect runs only after the first render.
+
+Run every render
+
+none
+
+Effect runs after every render .
+
+Run on specific updates
+
+[dep1, dep2]
+
+Effect runs only when any dependency changes.
+
+Cleanup on unmount
+
+[] or deps
+
+Cleanup function runs before unmounting.
+
+Examples
+a) Effect that runs once on mount
+
+b) Effect that runs on state updates
+
+c) Effect without dependency array (runs every render)
+
+When to use UseEffect
+1) When Fetching data from an API
+In order to avoid infinite loops just like the previous example we need to use useEffect for fetching data
+from an API.
+writing fetch function like this
+using useEffect will solve the
+problem of infinite fetch as you
+have seen in the previous example
+
+Other uses are
+Event listeners (e.g., window.resize, keydown)
+DOM manipulation (e.g., focusing an input, scrolling)
+Subscriptions (e.g., WebSocket, Firebase, API streams)
+Timers (e.g., setTimeout, setInterval)
+Cleaning up resources (removing listeners, cancelling timers, unsubscribing)
+
+5. Key Points to Remember
+1.useEffect runs after render, not during render.
+2.Always include dependencies to avoid bugs with stale values.
+3.Effects can be multiple in a component. Each useEffect is independent.
+
+Components & Props
+GDG AASTU 2025
+
+Table of Contents
+
+1
+
+Introduction to React Components
+
+2
+
+Creating Your First Component
+
+3
+
+Understanding Component Composition
+
+4
+
+What Props Are in React
+
+5
+
+Passing and Using Props Effectively
+
+6
+
+Building Reusable UI with Components & Props
+
+Component & Props
+
+3
+
+What is Component?
+A React component is a reusable UI building
+block.
+Components are independent and reusable
+code.
+It allows you to break down complex
+interfaces into smaller, manageable pieces.
+Parent Component is group of all child components.
+
+Components & props
+
+Think of components as LEGO
+blocks. Just like how you can use
+different LEGO pieces to build a
+castle or a spaceship, you use
+components to build your web
+applications.
+
+Component & Props
+
+5
+
+Types of Component?
+In React, there are two main ways to create components:
+I.
+II.
+
+functional components and
+class components.
+
+Both are used to display UI and manage behavior, but they
+work differently.
+
+Component & Props
+
+6
+
+Functional Components
+●
+
+●
+
+Functional components are the modern and
+simpler way of writing React components.
+They are just JavaScript functions that
+return some UI.
+They’re easy to read, easy to write, and
+work smoothly with React’s Hooks, which
+let you manage state and handle side effects
+without writing long code.
+
+Component & Props
+
+7
+
+Class Components
+● Class components use JavaScript classes
+to build React UI. They were the main
+way to handle state and lifecycle
+methods before Hooks were introduced.
+● Class components rely on this.state and
+methods like componentDidMount to
+control behavior. They’re more complex
+and require more code.
+
+Component & Props
+
+8
+
+Understanding Component
+Composition
+● Component composition is the idea
+of building complex UIs by
+combining smaller, reusable
+components. Instead of writing
+everything in a single component,
+you break your UI into multiple
+pieces that each handle a specific
+part of the interface
+
+Introduction to React
+
+Components:
+The Building Blocks: React splits the UI into independent, reusable pieces called
+Components.
+Thinking in React:
+A Button is a component.
+A Navbar is a component.
+The whole Page is a component that holds other components.
+Benefit: Modularity and Reusability. If a button breaks, you fix the Button component,
+and it updates everywhere.
+
+9
+
+Introduction to React
+
+Components - Example
+// This is a functional component
+function WelcomeButton() {
+return <button>hi!</button>;
+}
+// You can use it like an HTML tag
+function App() {
+return (
+<div>
+<h1>My App</h1>
+<WelcomeButton /> {/* Custom component! */}
+</div>
+);
+
+10
+
+Component & Props
+
+11
+
+Creating Your First Component
+Creating Your First Component (Step by Step)
+Step 1: Inside the src folder of your React project, create a
+new file called Navbar.tsx.
+Step 2: Open Navbar.tsx and write a simple function that
+returns JSX.
+Step 3: Export the component at the end of the file so it
+can be used in other files:
+Step 4: Open your main App.tsx file.
+Step 5: Import the Welcome component at the top of
+App.tsx:
+
+Components and Props
+
+React Props
+
+Components and Props
+
+React Props
+What Props Are in React?
+Props are inputs you pass to a component — like function arguments.
+Key Points:
+● Short for properties
+● Always Passed from parent → child
+● Allow components to be dynamic
+● They are read-only
+
+13
+
+Componentes and Props
+
+WantedBoard is the parent component
+that renders WantedPoster.
+●
+●
+●
+●
+●
+
+It sends data to the child using props
+like name, crime, reward, and emoji.
+The child component receives these
+values through destructuring.
+The poster UI updates dynamically
+based on the props passed.
+This shows how props make
+components flexible and reusable.
+Changing the props instantly changes
+the poster without touching the
+component code.
+
+Componentes and Props
+
+How to Pass Props ?
+
+Interactive Reading from React Doc
+Passing Props
+
+Components and Props
+
+Building Reusable UI with Components & Props
+●
+
+Accepting dynamic data through Props make Components reusable
+
+Introduction to React
+
+Questions?
+
+17
+
+Questions?
+Questions?
+
+Componets and Props
+
+Class Work
+1. Write a React component called ProductCard that takes these props:
+●
+●
+●
+
+title
+price
+isAvailable
+
+2. The component should:
+●
+●
+●
+
+Display the product title
+Display the price
+Show “In Stock” if isAvailable is true, otherwise show “Out of Stock”
+
+3. Then create a parent component that uses ProductCard three times with different values.
+NB: Apply the folder structure you have learned in the previous lecture
+
+Componets and Props
+
+Home Work(TASK 3)
+Create a React app that displays a list of team members
+using a reusable MemberCard component. Each card should
+show the member’s name, role, photo, and a short bio, with
+data passed via props. Use a parent Team component to map
+over an array of members and render multiple card
+
+Componentes and Props
+
+Next Lesson
+
+20
+
+Thank you!
+
+Lists & Conditional
+Rendering in React
+Building dynamic UIs the React way 🚀
+
+Prepared By: Abrham, Ekhlas & Biruk
+
+Why Lists & Conditional Rendering?
+
+Dynamic Data Display
+
+State & Logic Driven UI
+
+React's Core Strength
+
+Most applications need to display data
+
+The user interface often depends on the
+
+React truly shines when it comes to
+
+that changes frequently, like a list of
+
+current state of your application and
+
+building user interfaces that are a direct
+
+products, users, or messages. Lists in
+
+specific business logic. Conditional
+
+reflection of your data combined with
+
+React provide an efficient way to render
+
+rendering allows your UI to adapt instantly
+
+specific conditions. Mastering these
+
+these dynamic collections.
+
+to these changes.
+
+concepts unlocks powerful UI capabilities.
+
+Real-world examples:
+Todo Apps, Dashboards, E-commerce Platforms, Social Media Feeds
+
+Lecture Flow
+01
+
+02
+
+03
+
+Rendering Lists in React
+
+Mastering .map()
+
+The Importance of Keys
+
+04
+
+05
+
+06
+
+Conditional Rendering
+
+&& and Ternary Operators
+
+Combined Real-World
+Example
+
+07
+
+Brain Teasers
+
+🧠
+
+Lists in React: From Data to Display
+At its core, a list in React is simply a JavaScript array of data. React
+provides powerful mechanisms to take each item from that array and
+transform it into a corresponding UI element.
+This means you can easily display collections of items, whether they are user
+comments, product descriptions, or navigation links, directly in your
+application.
+“You can build collections of elements using JavaScript array methods,
+like .map(), to render lists of items.”
+— React Documentation
+
+Rendering Lists with .map()
+const tasks = ["Learn React", "Practice JS", "Build
+Projects"];
+function TaskList() {
+return (
+<ul>
+{tasks.map(task => (
+<li>{task}</li>
+))}
+</ul>
+);
+}
+
+Key idea: The .map() method is your best friend for transforming
+an array of data into an array of JSX elements, ready for
+rendering!
+
+Brain Teaser: What JavaScript method is commonly used to
+render lists in React?
+Take a moment to consider which array method is specifically designed for transforming elements into a new array, perfect for JSX.
+
+Choose the best option:
+A. forEach()
+
+B. filter()
+
+C. map()
+
+D. reduce()
+
+Brain Teaser: What JavaScript method is commonly used to
+render lists in React?
+Take a moment to consider which array method is specifically designed for transforming elements into a new array, perfect for JSX.
+
+Choose the best option:
+A. forEach()
+
+B. filter()
+
+C. map()
+
+D. reduce()
+
+🟩 C. map() is the correct answer! It creates a new array by calling a provided function on every element in the calling array.
+
+Working with filter() in React
+In real-world applications, we rarely display all data at once.We often need to
+show only specific items based on conditions such as status, category, or
+availability.
+
+The JavaScript filter() method helps us select only the data we want before
+rendering it in React.
+
+filter() creates a new array containing only the elements that satisfy a given condition.
+const completedTasks = tasks.filter(
+task => task.completed === true
+);
+
+Working with reduce() in React
+Sometimes, instead of rendering a list, we need to:
+Count items
+Calculate totals
+Generate summary values
+The JavaScript reduce() method helps transform an array into a single value.
+
+const completedCount = tasks.reduce(
+(count, task) => task.completed ? count + 1 : count,
+0
+);
+<p>Completed Tasks: {completedCount}</p>
+
+Keys in Lists: Essential for React's Performance
+The key prop is a special string attribute you need to include when
+creating lists of elements. It helps React identify which items have
+changed, been added, or been removed.
+Keys must be unique among siblings in a list. A good key makes
+your application more efficient and prevents unexpected UI behavior
+when the list changes.
+“Keys help React identify which items have changed, are added,
+or are removed. Keys should be given to the elements inside the
+array to give the elements a stable identity.”
+— React Documentation
+
+Keys: Good vs. Bad Practices
+Understanding how to properly assign keys is critical for stable and performant React applications.
+
+1
+
+❌ Bad Practice: Missing or Incorrect Keys
+tasks.map(task => <li>{task}</li>)
+
+2
+
+✅ Good Practice: Unique, Stable Keys
+tasks.map(task => (
+<li key={task.id}>{task.name}</li>
+
+Without a key, React struggles to efficiently update the list when items are reordered,
+
+))
+
+added, or removed, leading to potential bugs and performance issues.
+Always use a stable, unique identifier from your data (e.g., a database ID). This allows
+tasks.map((task, index) => (
+<li key={index}>{task}</li>
+))
+
+Warning: Using index as a key is generally discouraged, especially if the list items can
+be reordered or filtered. It can cause state issues with components.
+
+React to correctly track each component instance.
+
+Brain Teaser: Why does React require a key prop?
+Think about React's core function: efficiently updating the DOM. What role does the key play in that process?
+
+Choose the best option:
+A. For styling
+
+B. To uniquely identify elements
+
+C. To make JSX valid
+
+D. To auto-sort lists
+
+Brain Teaser: Why does React require a key prop?
+Think about React's core function: efficiently updating the DOM. What role does the key play in that process?
+
+Choose the best option:
+A. For styling
+
+B. To uniquely identify elements
+
+C. To make JSX valid
+
+D. To auto-sort lists
+
+Conditional Rendering: Dynamic UI Based on Logic
+Conditional rendering is a powerful concept in React that allows you to
+display different UI elements or components based on certain
+conditions or states.
+This means your UI isn't static; it can actively respond to user interactions,
+data fetching status, user authentication, and much more.
+
+Common Scenarios:
+Displaying a "Loading..." spinner while data is being fetched.
+Showing "Login" or "Logout" buttons based on user
+authentication.
+Showing a message like "No items found" for an empty list.
+Toggling visibility of UI elements (e.g., modals, sidebars).
+
+function Greeting({ isLoggedIn }) {
+if (isLoggedIn) {
+
+Exercise: Lists & Conditional Rendering
+
+You are given a list of tasks. Each task has:
+1. An id
+2. A title
+3. A completed status (true or false)
+
+Sample Task Array
+const tasks = [
+{ id: 1, title: "Learn React basics", completed: true },
+{ id: 2, title: "Practice JSX", completed: true },
+{ id: 3, title: "Understand conditional rendering", completed: false },
+];
+
+Task 1: Render the Task List
+Use the .map() method to display all tasks in a list.
+Each task should show its title.
+Use the task id as the key when rendering the list.
+
+Task 2: Conditional Rendering
+If all tasks are completed, display the message:
+“Keep up the good work!”
+If the task list is empty, display the message:
+“No tasks for today!”
+Otherwise, only show the task list.
+
+Resources
+React Rendering
+List and Conditional Rendering
+For fun and relax
+
+Don’t forget your
+homework next slide
+
+Homework: Product Showcase with Conditional Cards
+Objective
+Build a small React feature that displays a list of products using reusable card components. Products
+should be rendered dynamically from a static data array, with conditional UI elements based on product
+properties.
+
+1. Product Data (Static)
+Create a file or variable that contains an array of product objects.
+
+2. ProductCard Component
+It must:
+Display the product image
+Show product name and price
+Conditionally render:
+“Out of Stock” badge if inStock is false
+“Featured” label if isFeatured is true
+Apply a different CSS class when the product is out of stock
+Example structure (do not copy directly, create your own):
+
+Homework: Product Showcase with Conditional Cards
+3. ProductList Component
+Create a ProductList component that:
+
+4. Conditional Rendering Rules
+If there are no products, display a message:
+
+Uses .map() to render multiple ProductCard
+
+“No products available at the moment.”
+
+components
+
+If a product price is greater than a chosen value (for
+
+Passes all necessary data via props
+
+example, 100), display a “Premium Product” text inside
+
+Uses key correctly on each rendered item
+
+the card
+Images must not render if the image value is missing
+(use conditional rendering)
+
+5. App Component
+The App component should:
+Import and render ProductList
+Pass the product array as props
+Contain no logic other than rendering
+
+Routing in
+React
+GDG AASTU 2025
+
+Table of Contents
+
+1
+
+SPA (Single Page Application) vs. Traditional Websites
+
+2
+
+Core Components (BrowserRouter, Routes, Route)
+
+3
+
+Dynamic Routing & Programmatic Routing
+
+4
+
+Nested Routing and Query based Routing
+
+5
+
+Tasks and Homework
+
+Routing in React
+
+3
+
+The Concept - SPA vs. MPA
+Traditional Websites (MPA):
+Workflow: Client → HTTP Request → Server →
+HTTP Response.
+Behavior: Synchronous communication where
+every click triggers a full page reload.
+Disadvantages:
+●
+●
+●
+
+Inefficient: Re-downloads the same resources
+(header, footer, etc.).
+Poor UX: The screen "flashes" white between
+pages.
+Stateless: The app "forgets" everything on
+reload unless cookies are used.
+
+Routing in React
+
+4
+
+The Concept - SPA vs. MPA
+Example 1: How Old Websites Work (Traditional)
+Imagine you are on the Home Page and you click a link to
+go to the About Page.
+Click: You click the "About" link.
+Request: The browser asks the Server: "Please send me
+the About Page file".
+Reload: The Server sends a brand new HTML file. The
+screen flashes white and the entire page reloads from
+scratch.
+Result: It feels slower because you re-downloaded
+everything (headers, footers, etc.).
+
+Routing in React
+
+5
+
+The Concept - SPA vs. MPA
+The SPA Solution:
+●
+●
+●
+●
+
+Single HTML File: React loads one HTML file
+initially.
+No Server Request on Navigation: Routing is
+handled entirely in the browser.
+Client-Side Routing: When you click a link,
+React Router(JavaScript) intercepts the event.
+Instant Swapping: We change the view
+without refreshing the page.
+
+Routing in React
+
+6
+
+The Concept - SPA vs. MPA
+Example 2: How React Router Works (SPA)
+Imagine you are on the Home Page and you click a link to
+go to the About Page.
+Click: You click the "About" link.
+Intercept: React Router jumps in and says, "Stop! Do not
+ask the server for a new file"
+Update: React changes the URL in the browser bar
+automatically (e.g., to /about).
+Swap: React removes the Home Component and puts the
+About Component on the screen instantly.
+Result: No screen flash, no reload, and it feels instant.
+
+Routing in React
+
+7
+
+What is React Router?
+React Router is the standard routing library for React.
+It allows you to build Single Page Applications (SPAs) where navigation happens without full
+page reloads.
+Installation:
+
+npm install react-router-dom.
+
+Core Purpose:
+Synchronizing the UI with the URL: React Router intercepts the URL change and dynamically renders the
+appropriate React component.
+Creating a Multi-Page Experience in an SPA: It simulates the feel of a traditional multi-page application, but all
+within a single initial HTML load.
+Managing Browser History: It uses the browser's history API to maintain a history stack, allowing for bookmarkable
+URLs and proper handling of navigation.
+
+Routing in React
+
+The Core Architecture
+The Three Pillars of React Router Content: To make routing work, we use these three
+components in a specific hierarchy:
+<BrowserRouter> (The Manager): The "Parent" of the entire app.
+●
+
+It connects your app to the browser’s URL bar and handles the "Forward" and "Back" buttons.
+
+<Routes> (The Switchboard): It looks at the current URL and searches through its children to find a match.
+●
+
+It ensures that only one page is shown at a time.
+
+<Route /> (The Rule): Defines the relationship: "If path is X, show Component Y."
+●
+●
+
+Requires two props: path (the URL) and element (the Component).
+Conceptually: “When the URL/path looks like this, show this UI/component”
+
+Mental Model
+Browser Router -> listens, Routes-> judges , Route -> rule
+
+8
+
+Routing in React
+
+9
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+
+function App() {
+return (
+<BrowserRouter> // usually imported as <Router>
+<Routes>
+<Route path="/" element={<Home />} />
+<Route path="/about" element={<About />} />
+</Routes>
+</BrowserRouter>
+);
+}
+
+Routing in React
+
+10
+
+1.
+
+Creating Pages
+
+function Home() {
+return <p>Welcome to the home page</p>;
+}
+function About() {
+return <p>Welcome to the about page</p>;
+}
+
+2. Mapping them to routes
+<Routes>
+<Route path="/" element={<Home />} />
+<Route path="/about" element={<About />} />
+</Routes>
+
+Routing in React
+
+11
+
+Navigation - Link vs. NavLink
+Never use <a>: It causes a full page reload.
+Use <Link>: Updates the URL internally for basic navigation.
+Use <NavLink> (For Menus): A special version of Link that knows if it is "active".
+It automatically adds an active class to the link if it matches the current URL.
+
+import { NavLink } from "react-router-dom";
+// In your CSS: .active { color: red; font-weight: bold; }
+
+<nav>
+<NavLink to="/">Home</NavLink>
+<NavLink to="/about">About</NavLink>
+</nav>
+
+Routing in React
+
+12
+
+Dynamic Routing (URL Params)
+Used when pages share a layout but show different data based on some ID.
+Pattern: /users/:id.
+
+<Route path=”users/:id” element={<User/>} />
+
+Hook: useParams() extracts the value.
+Example:
+●
+●
+
+URL: website.com/users/42
+Code:
+
+import { useParams } from 'react-router-dom';
+function UserProfile() {
+let { id } = useParams();
+return <h1>Viewing User: {id}</h1>; // Renders "Viewing User: 42"
+}
+
+Routing in React
+
+13
+
+Programmatic Navigation (useNavigate)
+Sometimes you want to change the page without the user clicking a link.
+Concept: "Navigate using JavaScript logic instead of a manual click."
+The Hook: useNavigate().
+
+const navigate = useNavigate();
+const handleAction = () => {
+
+Common Workflow Example:
+1.
+2.
+3.
+4.
+
+// logic happens here...
+navigate("/success-page");
+
+User fills out a login form.
+};
+User clicks "Submit."
+Your code checks the password.
+If successful: You use Maps("/dashboard") to send them to their profile.
+
+Routing in React
+
+Nested Routing : Layouts & The <Outlet /> Content:
+Definition: One part of the page stays the same (Header/Sidebar), while only a specific section
+changes.
+The "Parent" Route: Holds the shared layout (like a Navbar).
+The <Outlet />: A special placeholder component. It tells React: "This is the exact spot where the
+sub-page should appear."
+
+Workflow Example:
+●
+●
+●
+●
+
+You have a Dashboard.
+The Sidebar stays on the left at all times.
+When you click "Stats," the stats appear in the middle.
+When you click "Settings," the settings swap into that same middle spot.
+
+14
+
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Outlet, Link } from "react-router-dom";
+function DashBoard() {
+
+function App() {
+
+return (
+
+return (
+
+<div>
+
+<BrowserRouter>
+
+{/* Navigation - Always Visible */}
+
+<Routes>
+
+<nav>
+
+{/* Parent Route */}
+
+<Link to="/dashboard/profile">Profile</Link> |
+
+<Route path="/dashboard" element={<DashBoard />}>
+
+<Link to="/dashboard/settings">Settings</Link>
+
+{/* Child Routes (These fill the <Outlet />) */}
+
+</nav>
+
+<Route path="profile" element={<h1>User Profile</h1>} />
+
+{/* Placeholder - Where child components appear */}
+
+<Route path="settings" element={<h1>Account Settings</h1>}/>
+
+<section>
+
+</Route>
+
+<Outlet />
+
+</Routes>
+
+</section>
+
+</BrowserRouter>
+
+</div>
+);
+}
+
+);
+}
+
+Routing in React
+
+Query Based Routing (Search Params)
+What are Query Params? Optional values added to the end of a URL after a ?.
+Example: /search?query=react&sort=asc
+Use Case: Filtering lists, search results, or sorting data.
+Hook: useSearchParams()
+Works like useState: provides the current params and a function to update
+them.
+
+16
+
+Routing in React
+
+Query Based Routing (Search Params)
+import { useSearchParams } from "react-router-dom";
+function SearchPage() {
+const [searchParams, setSearchParams] = useSearchParams();
+const currentFilter = searchParams.get("filter"); // Reads ?filter=...
+return (
+<div>
+<p>Current Filter: {currentFilter}</p>
+<button onClick={() => setSearchParams({ filter: "active" })}>
+Show Active Only
+</button>
+</div>
+);
+}
+
+17
+
+Routing in React
+
+18
+
+Common Mistakes to Avoid
+●
+
+Forgetting to wrap your app in <BrowserRouter />
+
+●
+
+Using <a> tags instead of <Link>.
+
+●
+
+Not defining a 404 route for unknown paths.
+
+●
+
+Defining a route as /Contact but linking to /contact. (case sensitive)
+
+●
+
+Writing <Route path="about" ... /> (missing the /).
+
+●
+
+const id = useParams(); instead of const { id } = useParams();
+
+Routing in React
+
+Task:
+Task 1: Basic Navigation
+●
+●
+●
+
+Install react-router-dom.
+Wrap your App in BrowserRouter.
+Define three Route paths (Home, About, Contact).
+
+Task 2: Highlight Current Page
+●
+●
+●
+●
+
+Upgrade your Navbar.
+Replace <Link> with <NavLink>.
+Create a .active class in your CSS file (e.g., text-decoration: underline; color: blue;).
+Verify that the link for the page you are currently on lights up automatically.
+
+z
+
+19
+
+Routing in React
+
+20
+
+Homework
+Title: Homework: The "Movie Database" App Scenario: You are building a simple movie
+browser.
+Requirements:
+1.
+2.
+
+3.
+
+Home Page (/): A welcome text and a list of 3 movie titles.
+Movie Detail Page (/movie/:id):
+○
+When a user clicks a movie on the Home page, go to this URL.
+○
+Use useParams to display the ID of the movie they clicked (e.g., "Now showing
+details for Movie #1").
+Search Page (/search):
+○
+Add a button that says "Filter by Comedy".
+○
+When clicked, update the URL to /search?genre=comedy using
+useSearchParams.
+○
+Display the text "Current Genre: Comedy" on the screen by reading the query
+param.
+
+Routing in React
+
+Questions?
+
+21
+
+Questions?
+
+GDG AASTU - React
+
+Mastering
+localStorage in
+Modern Web
+Applications
+By Biruk Lemma
+
+Agenda
+What We'll Cover
+1.Why client-side storage?
+2.web storage evolution
+3.LocalStorage vs SessionStorage
+4.Basic API Methods
+5.Data Serialization
+6.React Implementation - Custom Hook
+7. Common Use Cases
+8.Security Consideration
+
+What is localStorage?
+Browser-based key-value storage
+(up to 5-10MB depending on
+browser)
+Data persists across browser
+sessions
+Domain-specific (data only
+accessible to same origin)
+
+Why Client-Side Storage?
+The Need for Persistence
+
+User Preferences (theme, language, settings)
+Shopping Carts & Drafts
+Offline Data Storage
+Performance Optimization (caching)
+Without localStorage: Data lost on page refresh
+With localStorage: Seamless user experience
+
+Web Storage Evolution
+Browser Storage Timeline
+
+2007: Cookies (4KB limit, sent with requests)
+2009: localStorage (~5-10MB, same-origin only)
+2010: sessionStorage (tab-specific)
+2012: IndexedDB (structured, large data)
+2014: WebSQL (deprecated)
+2018: Cache API (Service Workers)
+
+localStorage vs sessionStorage
+Browser Storage Timeline
+Feature
+Persistence
+Scope
+Capacity
+Use Case
+
+localStorage
+Permanent until cleared
+Same origin
+~5-10MB
+User preferences
+
+SessionStorage
+Tab/window lifetime
+Same tab only
+~5-10MB
+Form data, temporary state
+
+Basic API Methods
+Core Operations
+
+Remember: Always use JSON.stringify() for objects!
+
+Data Serialization
+
+Storing Complex Data
+
+✅ Store only strings
+✅ Use try-catch for error handling
+✅ Handle null/undefined cases
+
+React Implementation - Custom Hook
+
+Create Reusable Storage Hook
+Benefits: Consistent API, automatic
+persistence
+
+Common Use Cases
+1.User Preferences
+
+2. Form Persistence
+
+3. Shopping Cart
+
+Security Considerations
+
+What NOT to Store
+Authentication tokens
+Passwords & secrets
+Personal Identifiable
+Information (PII)
+Payment information
+Encryption keys
+
+What's OK to Store
+
+Non-sensitive user settings
+Shopping cart items (without
+prices)
+App state (filters, sorts)
+Cached API data (public)
+
+Resource and Documentation
+
+✅ Documentation
+✅ Have a fun :)
+
+Thanks!
+
+GDG AASTU 2026
+
+FIGMA
+
+Interface Design Tool
+
+How to get Started?
+Free Version Perks
+The free version of Figma allows
+you to work on up to 3 projects,
+collaborate with 2 team members,
+and enjoy unlimited file storage,
+making it a great option for learning,
+practice, and small personal or
+student projects.
+
+1.Create an account
+Go to figma.com and sign up
+using email or Google.
+2.Choose how to use it
+Browser (no install needed)
+Desktop app (Windows /
+macOS)
+3.Create a new design file
+Click New Design File to start
+from scratch.
+
+Getting started...
+Profile
+Where to get
+plugins,
+mockups,
+etc.
+
+Import
+file
+Create
+new
+project
+
+Team
+
+Recent
+project
+Project
+within
+team
+
+Create
+new
+team
+
+Creating a new design file
+Move (v)
+
+Frame (f)
+
+Hand (H)
+Pen tool (p) to adjust
+view
+
+Shapes, Text (t)
+e.g.:
+
+Rectangle
+(R)
+
+Comment
+(C)
+
+Where the
+file is saved
+
+Creating a frame (a/f)
+
+(2)
+A
+new
+layer will
+appear
+
+(1) Choose
+from
+different
+models
+
+Defining a grid and color of frame
+
+(1) Select
+layer
+(2) Create a
+grid, rows or
+columns
+
+(3) Fill frame
+
+Insert text (T)
+
+(1) Define
+text type,
+weight,
+height,
+spacing,
+alignment
+, etc.
+
+(2) Change
+text color
+
+Insert an image
+
+It is possible
+to edit an
+image in
+Figma
+
+Renaming layers (ctrl+R)
+
+Right click
+on the
+layer
+
+Group elements (Ctrl+G)
+
+Right click
+on the
+layers or on
+elements
+
+Creating components
+(1) Starting
+fresh,
+I've
+created
+a
+new frame
+called
+Component
+s and
+blocked the
+frame we
+were
+working on
+so none of
+the work is
+misplaced
+
+(3) Having the two layers
+selected, we will create a
+Component
+
+(2) On the
+new frame,
+created a
+rectangle
+using the
+shapes tool
+and the
+text
+tool
+
+Creating components
+
+Master
+component
+h
+
+Any alteration we do
+to the component will
+change its instances
+
+Creating instance of component
+
+Instance of the
+component,
+just copy the
+main
+component and
+past it
+
+Main
+
+Instance
+(identical)
+
+Creating instances
+(2) Moving the ellipse inside the layer
+Component 1, meaning moving the ellipse to be
+inside the main component, the behavior will be
+mimic in the instance of the component
+
+(1) I've created
+an ellipse
+inside the
+frame, but
+outside of the
+components
+
+Main
+
+Instance
+(identical)
+
+Creating instances
+
+Main
+
+Instance
+(identical)
+
+Note: This is useful
+in navigation bars,
+for example.
+
+Color picker tool
+
+I've created four squares
+to define our color palette
+
+Color picker tool
+
+Using color picker to choose color from image
+
+Distributing elements
+
+Evenly space
+elements between
+the first and the
+last selected
+
+Distributing elements
+
+Evenly space
+elements between
+the first and the
+last selected
+
+Creating color styles
+
+(2) Add new color style
+
+We don't have any
+
+(1) Find project's
+color styles
+
+Creating color styles
+
+(2) Add new color style
+(1) Choose one of the colors
+
+Creating color styles
+
+We now have the
+colors saved ready
+to use
+
+Note: The same works
+for typography, etc.
+
+Prototyping
+
+Creating interations between screens
+1.Choose the prototype option
+2.Create a new
+interaction
+
+(3) Define its
+caracteristcs,
+e.g., when I click
+image1, I will
+navigate to
+basics
+- second screen,
+with an animation
+
+Creating interations between screens
+(4) See interaction,
+a new tab will
+appear
+
+(5) See full project interaction
+(1) Choose the prototype option
+
+(2) Create a
+new interaction
+
+(3) Define its
+caracteristcs,
+e.g., when I click
+image1, I will
+navigate to
+basics
+- second screen,
+with an animation
+
+Creating scroll
+
+Really long
+text that
+does not fit
+inside the
+frame
+
+Creating scroll
+
+(3) Move the
+text Body
+inside the
+new frame
+
+(1) Create a
+new frame
+where user
+can scroll
+
+(2) Define area
+
+Creating scroll
+(2) Go to Prototype
+
+(3) Define type
+of scrolling
+
+(1) Select frame
+
+Creating a pop-up
+
+(1) Created a
+new button
+
+(2) Created a new frame
+which will be the pop-up
+when we click the button
+
+Creating a pop-up
+
+(4) Check interactions
+
+(2) Create
+new
+interaction
+when button
+is clicked
+(1) Select
+the button
+(3) Define
+were the
+overlay should
+appear. If
+Manual is
+chosen, it will
+be possible to
+move the
+overlay and
+position it
+wherever
+
+Sharing the prototype
+Share prototype
+
+Through an invite
+
+E.g., share prototype
+on webpage
+
+Good luck
+
+The best way to learn a
+new technology is to try
+it.
+
+Further resources:
+https://designlab.com/figma-101-course/introduction-tofigma
+https://www.figma.com/resources/learn- design/
+https://uxplanet.org/figma-all-you-need-to- know156b52b88e54 https://www.youtube.com/watch?
+v=3q3FV65ZrUs&ab_channel=DesignCourse
+
+CSS (Cascading Style Sheets)
+
+Introduction
+What is CSS?
+CSS (Cascading Style Sheets) is a style sheet language used to describe the
+presentation of documents written in HTML or XML. It controls how web
+pages look by defining:
+
+Colors
+Layouts
+Fonts
+Spacing
+Animations
+Responsiveness
+
+CSS syntax
+
+CSS selectors
+selecting by tag name
+
+Group selector
+
+selecting by class name
+
+selecting by Id name
+
+Universal Selector
+
+Adding CSS to a file
+Inline CSS allows you to apply styles directly within
+HTML tags using the style attribute. This method is
+useful for small-scale styling or when you need to
+apply a unique style to a single element.
+Internal CSS involves adding CSS styles directly
+within the HTML file by including them inside the
+<style> tags. This method is more efficient for
+applying styles to a single HTML document and keeps
+your CSS code more organized compared to inline
+styling.
+External CSS uses a separate .css file linked with the
+<link> tag, making it ideal for large projects by
+improving maintainability and reusability.
+
+CSS background
+
+CSS Border
+CSS borders define the outline around an HTML element, providing visual separation
+and emphasis within a webpage layout.
+Width is determined by the thickness of the border.
+Style is defined by the appearance of the border (solid, dashed, dotted, etc.).
+Color is specified by the chosen hue of the border.
+Borders can be applied to all sides or specific edges of an element.
+
+CSS Display
+The CSS display property determines how an element is displayed on a webpage,
+defining its layout behavior and how it interacts with other elements.
+It specifies the type of rendering box an element generates.
+Controls whether an element is shown as a block, inline, flex, grid, etc.
+Affects the layout structure and overall page flow.
+
+CSS Font
+TCSS fonts are used to style and enhance the appearance of text on a webpage,
+making it more readable and visually appealing. They help control how text looks and
+fits within the overall design.
+Used to set the size, weight, style, and color of text.
+Help create a consistent and attractive look across a website.
+Improve readability and align the text style with the website’s theme.
+
+CSS Margin
+CSS margins are used to create space outside an element’s border, helping to separate
+it from other elements on a webpage. They help in organizing the layout and
+preventing content from appearing too close together.
+
+CSS Padding
+CSS Padding property is used to create space between the element's content and the
+element's border. It only affects the content inside the element.
+CSS padding is different from CSS margin as the margin is the space between adjacent
+element borders and padding is the space between content and element's border.
+We can independently change the top, bottom, left, and right padding using padding
+properties.
+CSS provides properties to specify padding for individual sides of an element which are
+defined as follows:
+padding-top: Sets the padding for the top side of the element.
+padding-right: Sets the padding for the right side of the element.
+padding-bottom: Sets the padding for the bottom side of the element.
+padding-left: Sets the padding for the left side of the element.
+
+CSS Positioning
+CSS positioning is used to control the placement of elements on a web page. It allows
+elements to be positioned relative to the normal document flow, the browser window,
+or other elements.
+The position property defines how an element is positioned.
+Common position values include static, relative, absolute, fixed, and sticky.
+Positioning works with properties like top, right, bottom, and left.
+It helps create flexible layouts, overlays, and responsive designs.
+
+CSS Transform
+The CSS transform property is used to modify the appearance of an element by
+rotating, scaling, skewing, or translating it without affecting the document layout.
+Allows transformations like rotate(), scale(), skew(), and translate().
+Transforms are applied in 2D or 3D space.
+Does not affect the surrounding elements or page flow.
+Commonly used for animations, hover effects, and visual enhancements.
+refer to the following link
+https://www.geeksforgeeks.org/css/css-transform-property/
+
+Tailwind css
+Tailwind CSS is a modern, utility-first class framework that allows developers to
+style their websites directly within HTML using concise utility classes. Unlike
+traditional CSS, Tailwind CSS promotes rapid development by eliminating the need
+to write custom styles for every component.
+Tailwind CSS streamlines UI development through a utility-first approach that lets developers
+build custom designs directly in HTML without writing custom CSS, resulting in faster
+prototyping and more granular control over styling. It is responsive by default, with built-in
+utility classes that simplify creating mobile-friendly layouts without custom media queries,
+while its scoped, atomic classes allow precise local changes without affecting global styles.
+Tailwind minimizes CSS bloat by reducing the need for large custom stylesheets and purging
+unused styles, leading to lighter code and better performance. Unlike traditional frameworks
+like Bootstrap or Foundation, Tailwind avoids rigid prebuilt components and complex class
+naming, instead offering flexible customization, reusable components, effortless
+responsiveness, and clear documentation that together speed up development and improve
+maintainability.
+
+Using Tailwind CSS
+
+Bootstrap css
+Bootstrap is a popular front-end framework for building responsive and mobile-first
+websites. It provides pre-designed CSS, JavaScript components, and utility classes
+to quickly create modern and consistent user interfaces.
+It Includes pre-built responsive grid systems for mobile-first design.
+Offers a wide range of UI components like buttons, modals, and navbars.
+Provides built-in support for responsive typography, spacing, and utilities.
+Extensively customizable via Sass variables and Bootstrap's configuration.
+To start with Bootstrap, you need to install it on your project or use the CDN link.
+Follow these articles to install, depending on your system:
+How to install Bootstrap 5?
+How to Add Bootstrap in a Project?
+https://www.geeksforgeeks.org/blogs/which-css-framework-is-better-tailwind-cssor-bootstrap/
+
+Mini Project
+1, Home page → shows all items
+2, Cart page → selected items + total amount
+1️⃣ Add to Cart button
+- Button on each product
+2️⃣ Remove from Cart
+- One Remove button per item
+3️⃣ Quantity change
+- + and - buttons
+- Recalculate total price
+4️⃣ Simple product info
+- Name
+- Price
+- Image
+5️⃣If cart has no items:
+- Show message like “Your cart is empty”.
+6️⃣ Add additional things(optional)
+The mini project submission deadline is February 6.
+
+Thank you
+
+PART 1
+
+Introduction to
+Tailwind CSS + Setup
+
+A comprehensive guide to the utility-first framework. Learn why we
+use it, how it works, and how to set it up from scratch.
+
+What is Tailwind CSS?
+Tailwind CSS is a utility-first CSS framework. Unlike
+Bootstrap, which provides pre-built components like
+buttons and cards, Tailwind provides low-level utility
+classes.
+These classes allow you to build completely custom
+designs without ever leaving your HTML. It acts more
+like an API for your design system than a traditional UI
+kit.
+
+The "Utility-First" Concept
+
+Traditional CSS
+Utility Classes
+You write Semantic class names and custom
+CSS.
+
+You use small, single-purpose classes directly in
+HTML.
+<div class=”flex max-w-s mx-auto p-6”>
+-/div>
+
+Why Use Tailwind?
+
+Speed
+
+Customizable
+
+Tiny in Production
+
+Rapidly build user interfaces
+
+It is not opinionated. Through the
+
+Tailwind automatically removes all
+
+without switching back and forth
+
+tailwind.config.js file, you can
+
+unused CSS when building for
+
+between your HTML and CSS files.
+
+define your own colors, spacing,
+
+production, resulting in extremely
+
+Prototyping becomes incredibly
+
+and breakpoints.
+
+small CSS bundles (often 10kb).
+
+fast.
+
+More Reasons for tailwind!
+
+Design Consistency: Work within a predefined
+design system (colors, spacing, typography).
+No "Dead CSS": Only the classes you actually
+use are included in production.
+Easy Maintenance: No more hunting through
+thousands of lines of CSS files.
+
+Design Consistency
+Tailwind isn't just a collection of classes; it's a
+design system. It provides pre-defined spacing,
+color, and typography scales.
+By using these tokens, you ensure that every part
+of your UI feels aligned and cohesive without
+guessing pixel values.
+
+Visual Comparison
+No Naming Struggles: You don't have to
+invent class names like
+.sidebar-inner-wrapper just to add padding.
+Safer Changes: CSS is global and fragile.
+Utility classes are local to the element, so
+changing one thing won't break something
+else on a different page.
+Mobile-First: Built-in responsive modifiers
+like md:flex make responsiveness intuitive.
+
+Step 1 Installation Vite Specific)
+
+Open your terminal in your project directory and run these
+commands to install Tailwind CSS via npm and generate
+your configuration file.
+
+npm install adds the package.
+npx tailwindcss init creates the tailwind.config.js
+file.
+
+# Install Tailwind
+npm install tailwindcss @tailwindcss/vite
+# Configure the Vite plugin (vite.config.ts)
+import { defineConfig } from 'vite'
+import tailwindcss from '@tailwindcss/vite'
+export default defineConfig({
+plugins: [
+tailwindcss(),
+],
+})
+
+Step 2 Configure Template Paths
+
+Why is this crucial?
+Tailwind uses a Just-In-Time JIT engine. It
+scans your HTML/JS files to see which classes
+you are using.
+If you don't configure the content array correctly,
+Tailwind won't generate any CSS because it
+won't "see" your classes.
+
+tailwind.config.js
+module.exports = {
+content: [
+"./src/**/*.{html,js}",
+-/ Add paths to all your template files
+],
+theme: {
+extend: {},
+},
+plugins: [],
+}
+
+Step 3 Add Tailwind Directives
+
+Create a main CSS file (e.g., src/main.css) and add the
+three standard Tailwind directives at the very top.
+These directive act as placeholders that Tailwind will
+replace with the actual generated CSS during the build
+process.
+
+src/main.css
+
+@import "tailwindcss";
+
+Step 4 Start the Build Process
+
+# Run your CLI tool to scan your input file and build the output
+npm run dev
+
+Start your build process
+Run your build process with npm run dev or whatever command is configured
+in your package.json file.
+
+Pro Tip: Editor Setup
+To get the most out of Tailwind, install the Tailwind
+CSS IntelliSense extension for VS Code.
+
+Autocomplete: Suggests classes as you
+type.
+Linting: Highlights errors in your CSS.
+Hover Preview: Shows the actual CSS
+generated by a utility class.
+
+ESSENTIAL ECOSYSTEM & BEST PRACTICES
+Tool / Concept
+
+Why It Matters
+
+Pro Tip
+
+VS Code IntelliSense
+
+Auto-completes class names and shows CSS colors/values. Always install the official extension.
+
+Prettier Plugin
+
+Automatically sorts classes in a standard, consistent order.
+
+Helps avoid class duplication in teams.
+
+Tailwind UI
+
+Professional pre-built component library by the creators.
+
+Great for learning structural patterns.
+
+Don't Abstraction Early
+
+Avoid creating custom classes (e.g., .btn) too soon.
+
+Use utilities until a pattern repeats 5+ times.
+
+Q&A
+Any questions about the installation or utility-first workflow?
+
+Documentation
+tailwindcss.com
+
+Community
+discord.gg/tailwindcss
+
+PART 2
+
+Mastering Tailwind CSS:
+Usage & Workflow
+A deep dive into utility classes, state management, responsiveness, and the
+logic behind the framework.
+
+How It Works: The Engine
+
+Not a Static File
+Traditional frameworks give you a giant CSS file
+with every button style imaginable. Tailwind is
+different. It's a Just-In-Time JIT engine.
+It doesn't generate CSS for classes you might
+use. It only generates CSS for classes you
+actually use.
+
+The Scan Process
+The engine watches your files.
+It detects a class string like .
+It looks up the definition for that utility.
+It injects that exact CSS rule into your
+output file instantly.
+
+The Syntax: Logic-Based
+
+Predictable
+
+Shorthand
+
+Composition
+
+Most utilities follow a pattern.
+
+It uses standard CSS
+
+You build components by
+
+abbreviations.
+
+composing small utilities
+
+text-center sets text-align:
+
+bg- for background, p- for
+
+center.
+
+padding, m- for margin.
+
+together, like Lego blocks,
+rather than writing a monolith
+class.
+
+Spacing & Sizing
+
+Tailwind's spacing scale is based on 0.25rem 4px.
+= 0.25rem 4px
+= 1rem 16px
+= 2rem 32px
+= width: 100%
+= height: 100vh
+
+Typography & Colors
+
+<h1 class="text-3xl font-bold text-blue-500">
+Hello World
+-/h1>
+
+<button class="bg-slate-800 text-white border-gray-600">
+Submit
+-/button>
+
+Layouts: Flexbox & Grid
+
+Stop fighting with floats. Use modern layout utilities
+directly in your HTML.
+Flexbox
+flex, items-center, justify-between, flex-col
+
+Grid
+grid, grid-cols-3, gap-4
+
+Interactivity: Modifiers
+
+In traditional CSS, you write a separate block for :hover. In
+Tailwind, you just prefix the utility with the state name
+followed by a colon.
+<button class="bg-blue-500 hover:bg-blue-600
+active:scale-95 transition">
+Click Me
+-/button>
+
+Utility-First in Action
+Direct Element Styling
+
+Instead of writing a complex .card rule, you
+compose properties:
+flex: Display Flexbox
+bg-white: White background
+shadow-lg: Large drop shadow
+rounded-xl: 12px border radius
+
+Responsive Design
+Tailwind is Mobile-First. Unprefixed utilities target ALL
+screens (including mobile). You use breakpoints to
+override them for larger screens.
+<div class="flex-col md:flex-row">
+-/ Mobile: Vertical Column
+-/ Tablet & Up: Horizontal Row
+-/div>
+
+sm: 640px, md: 768px, lg: 1024px, xl: 1280px
+
+Dark Mode
+
+Dark mode is just another modifier. Use dark: to specify
+what a utility should look like when dark mode is enabled.
+
+<div class="bg-white dark:bg-slate-900
+text-black dark:text-white">
+Adaptive Card
+-/div>
+
+Arbitrary Values
+
+The Constraint
+
+The Solution: [ ]
+
+Sometimes you need a specific value that isn't in
+
+Use square brackets to "break out" of the system
+
+your design system, like a top value of exactly 17
+
+on the fly.
+
+pixels or a specific brand hex code.
+
+v4 Customization: CSS Variables
+
+In Tailwind v4, we don't rely on a JS config file for
+themes. We use standard CSS variables inside the
+@theme block.
+
+@import "tailwindcss";
+@theme {
+--color-primary: #3b82f6;
+
+Once defined, these variables automatically become
+utility classes (e.g., text-primary).
+
+--font-display: "Satoshi", sans-serif;
+}
+
+Q&A
+Time to try it out. Questions about syntax or specific use cases?
+
+

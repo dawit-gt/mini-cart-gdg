@@ -1,8 +1,97 @@
-#root {
-  max-width: 1280px;
+.container {
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 20px;
+  background: #efe9e1;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(87, 71, 58, 0.1);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  border: 2px solid #57473a;
+  padding: 20px;
   text-align: center;
+  background: #efe9e1;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(87, 71, 58, 0.2);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(87, 71, 58, 0.3);
+}
+
+.card img {
+  max-width: 100%;
+  height: 100px;
+  border-radius: 10px;
+  margin: 0 auto;
+  display: block;
+}
+
+.card h3 {
+  color: #57473a;
+  margin: 10px 0;
+}
+
+.card p {
+  color: #57473a;
+  font-weight: bold;
+}
+
+.card .description {
+  color: #57473a;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.card button {
+  background: #57473a;
+  color: #efe9e1;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.card button:hover {
+  background: #efe9e1;
+  color: #57473a;
+  border: 1px solid #57473a;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 2px solid #57473a;
+  border-radius: 5px;
+  background: #efe9e1;
+  color: #57473a;
+}
+
+.cart-item {
+  border: 1px solid #57473a;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: #efe9e1;
+  color: #57473a;
+  border-radius: 5px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
 }
 
 .logo {
@@ -12,10 +101,10 @@
   transition: filter 300ms;
 }
 .logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
+  filter: drop-shadow(0 0 2em #57473a);
 }
 .logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+  filter: drop-shadow(0 0 2em #57473a);
 }
 
 @keyframes logo-spin {
@@ -38,5 +127,5 @@
 }
 
 .read-the-docs {
-  color: #888;
+  color: #57473a;
 }
